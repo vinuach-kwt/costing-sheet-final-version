@@ -1,0 +1,6 @@
+{
+  "name": "Tender Costing & Quotation System",
+  "description": "An offline advanced Tender Costing & Quotation Management application with Excel-like sheet capabilities, multi-currency conversion, manufacturer database integration, historical records, version control, and analytics dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
